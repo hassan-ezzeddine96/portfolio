@@ -2,6 +2,7 @@ import React from "react";
 import '@fortawesome/free-regular-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faReact, faDocker, faAppStoreIos } from '@fortawesome/free-brands-svg-icons';
+import { faEthernet } from '@fortawesome/free-solid-svg-icons';
 import Chip from '@mui/material/Chip';
 import '../assets/styles/Expertise.scss';
 
@@ -37,6 +38,19 @@ const labelsThird = [
     "Android Studio",
     "kotlin",
     "Firebase",
+];
+const labelsLowCurrent = [
+    "ELV / Low Current",
+    "ICT Infrastructure",
+    "Structured Cabling",
+    "Fiber Optics",
+    "Networking",
+    "CCTV",
+    "Access Control",
+    "Fire Alarm",
+    "BMS",
+    "Public Address",
+    "Testing & Commissioning",
 ];
 
 function Expertise() {
@@ -80,6 +94,32 @@ function Expertise() {
                         ))}
                     </div>
                 </div>
+                <div className="skill">
+    <FontAwesomeIcon 
+        icon={faEthernet} 
+        size="3x" 
+        style={{ color: '#0D96F6' }}
+    />
+
+    <h3>Low Current & ICT Systems</h3>
+
+    <p>
+    I have experience in Low Current, ELV, and ICT systems, covering
+    passive and active infrastructure, structured cabling, security,
+    fire alarm, BMS, public address, and system testing and commissioning.
+</p>
+
+    <div className="flex-chips">
+        <span className="chip-title">Tech stack:</span>
+        {labelsLowCurrent.map((label, index) => (
+            <Chip 
+                key={index} 
+                className="chip" 
+                label={label} 
+            />
+        ))}
+    </div>
+</div>
             </div>
         </div>
     </div>

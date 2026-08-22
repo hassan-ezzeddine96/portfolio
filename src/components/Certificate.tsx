@@ -5,6 +5,7 @@ import LinkRounded from '@mui/icons-material/LinkRounded';
 import '../assets/styles/Certificate.scss';
 import esri from '../assets/images/esri.png';
 import udemy from '../assets/images/udemy.png';
+import CommScope from '../assets/images/commscope_logo2.png';
 import sefactory from '../assets/images/sefactory.png';
 
 const labels1 = [
@@ -84,6 +85,13 @@ const labels10 = [
     "Swagger API",
     "Serialization",
 ];
+const labels11 = [
+    "Structured Cabling",
+    "Copper Cabling",
+    "Fiber Optic Cabling",
+    "Testing",
+    "Cable Management",
+];
 
 function Certificate() {
     return (
@@ -91,6 +99,25 @@ function Certificate() {
             <div className="certifications-container">
                 <h1>Licences & Certifications</h1>
                 <div className="certifications-grid">
+                     <div className="certification">
+                        <div className="row">
+                            <img src={CommScope}
+                                alt="" width="60px" height="60px" />
+                            <div className="column">
+                                <h3>
+                                    <a href="https://www.commscopetraining.com/training/achievement/eaa4750896d8b89" target="_blank" rel="noreferrer">
+                                        SYSTIMAX Cabling Installer <LinkRounded /></a>
+                                </h3>
+                                <p>Issued Dec 2025 </p>
+                            </div>
+                        </div>
+                        <div className="flex-chips">
+                            <span className="chip-title">Skills:</span>
+                            {labels11.map((label, index) => (
+                                <Chip key={index} className='chip' label={label} />
+                            ))}
+                        </div>
+                    </div>
                     <div className="certification">
                         <div className="row">
                             <img src={udemy}

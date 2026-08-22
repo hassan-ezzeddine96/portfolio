@@ -2,7 +2,7 @@ import React from "react";
 import GitHubIcon from '@mui/icons-material/GitHub';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
 import '../assets/styles/Main.scss';
-import myProfile from '../assets/profile.jpg';
+import myProfile from '../assets/Profile2.jpeg';
 
 function Main() {
 
@@ -18,7 +18,7 @@ function Main() {
             <a href="https://www.linkedin.com/in/hassan-ezzeddine-b01963171/" target="_blank" rel="noreferrer"><LinkedInIcon/></a>
           </div>
           <h1 className="name">Hassan Ezzeddine</h1>
-          <p>Full Stack Engineer</p>
+          <p>Technical Solutions Engineer</p>
 
           <div className="mobile_social_icons">
             <a href="https://github.com/hassan-ezzeddine96" target="_blank" rel="noreferrer"><GitHubIcon/></a>

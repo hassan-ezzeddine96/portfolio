@@ -6,6 +6,7 @@ import '../assets/styles/Certificate.scss';
 import esri from '../assets/images/esri.png';
 import udemy from '../assets/images/udemy.png';
 import CommScope from '../assets/images/commscope_logo2.png';
+import Huawei from '../assets/images/huawei.jpg';
 import sefactory from '../assets/images/sefactory.png';
 
 const labels1 = [
@@ -92,6 +93,19 @@ const labels11 = [
     "Testing",
     "Cable Management",
 ];
+const labels12 = [
+    "Huawei Enterprise Solutions",
+    "Technical Presales",
+    "Solution Design",
+    "IP Networking",
+    "Network Architecture",
+];
+const labels13 = [
+    "Advanced Network Architecture",
+    "Huawei Datacom Solutions",
+    "Campus Network Design",
+    "Technical Consulting",
+];
 
 function Certificate() {
     return (
@@ -99,16 +113,54 @@ function Certificate() {
             <div className="certifications-container">
                 <h1>Licences & Certifications</h1>
                 <div className="certifications-grid">
+                    <div className="certification">
+                        <div className="row">
+                            <img src={Huawei}
+                                alt="" width="60px" height="60px" />
+                            <div className="column">
+                                <h3>
+                                    <a href="https://drive.google.com/file/d/1MoClTvyZbCsZWHZsoesubMGTrej8yqFD/view?usp=sharing" target="_blank" rel="noreferrer">
+                                        Huawei Certified Specialist Expert Presales-Datacom (HCSE)  <LinkRounded /></a>
+                                </h3>
+                                <p>Valid Through Nov 30 2028 </p>
+                            </div>
+                        </div>
+                        <div className="flex-chips">
+                            <span className="chip-title">Skills:</span>
+                            {labels13.map((label, index) => (
+                                <Chip key={index} className='chip' label={label} />
+                            ))}
+                        </div>
+                    </div>
+                    <div className="certification">
+                        <div className="row">
+                            <img src={Huawei}
+                                alt="" width="60px" height="60px" />
+                            <div className="column">
+                                <h3>
+                                    <a href="https://drive.google.com/file/d/13HbrwnAnDTcLsCtVFao3oyPT_lpvkNFw/view?usp=sharing" target="_blank" rel="noreferrer">
+                                        Huawei Certified Specialist Associate Presales-IP Network (HCSA)  <LinkRounded /></a>
+                                </h3>
+                                <p>Valid Through Oct 31 2028 </p>
+                            </div>
+                        </div>
+                        <div className="flex-chips">
+                            <span className="chip-title">Skills:</span>
+                            {labels12.map((label, index) => (
+                                <Chip key={index} className='chip' label={label} />
+                            ))}
+                        </div>
+                    </div>
                      <div className="certification">
                         <div className="row">
                             <img src={CommScope}
                                 alt="" width="60px" height="60px" />
                             <div className="column">
                                 <h3>
-                                    <a href="https://www.commscopetraining.com/training/achievement/eaa4750896d8b89" target="_blank" rel="noreferrer">
+                                    <a href="https://www.commscopetraining.com/training/achievement/17e9274f9a447bf" target="_blank" rel="noreferrer">
                                         SYSTIMAX Cabling Installer <LinkRounded /></a>
                                 </h3>
-                                <p>Issued Dec 2025 </p>
+                                <p>Valid Through Dec 22 2028 </p>
                             </div>
                         </div>
                         <div className="flex-chips">
